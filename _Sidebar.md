@@ -1,2 +1,2 @@
-# Programming Mod
+# Programming Mode
 ### Creative Nerd
